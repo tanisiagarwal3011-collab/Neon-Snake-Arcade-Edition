@@ -618,15 +618,7 @@ while running:
 
         if event.type == pygame.KEYDOWN:
 
-             # BOSS LEVEL TESTING SHORTCUT
-            if event.key == pygame.K_b and game_state == PLAYING:
-                level = BOSS_LEVEL
-                boss_active = True
-                boss_health = BOSS_MAX_HEALTH
-                boss_victory_message = False
-                boss_victory_time = 0
-                OBSTACLES = MAZE_LEVELS[5]
-
+             
             # PAUSE / RESUME
             if event.key == pygame.K_SPACE:
 
