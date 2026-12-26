@@ -25,14 +25,21 @@ A feature-rich Snake game developed using **Python and Pygame CE**. This project
 Neon-Snake-Arcade-Edition/
 │
 ├── snake_game.py
-├── high_score.py
-├── achievements.py
+├── high_score.txt
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
 │
 └── assets/
-    └── screenshots/
+    └── achievements.webp.jpg
+    ├── boss.webp.jpg
+    ├── countdown.webp.jpg
+    ├── gameplay.webp.jpg
+    ├── game_over.webp.jpg
+    ├── instructions.webp.jpg
+    ├── main_menu.webp.jpg
+    ├── resume.webp.jpg
+    └── Settings.webp.jpg
 
 ## 🚀 How to Run the Project
 
@@ -54,31 +61,31 @@ python snake_game.py
 ## 📸 Screenshots
 
 ### Main Menu
-![main menu](main_menu.webp.jpg)
+![main menu](assets/main_menu.webp.jpg)
 
 ### Instructions
-![instructions](instructions.webp.jpg)
+![instructions](assets/instructions.webp.jpg)
 
 ### Settings
- ![setting](Settings.webp.jpg) 
+ ![setting](assets/Settings.webp.jpg) 
 
 ### Achievements
-![achievements](achievements.webp.jpg) 
+![achievements](assets/achievements.webp.jpg) 
 
 ### Countdown
-![countdown](countdown.webp.jpg) 
+![countdown](assets/countdown.webp.jpg) 
 
 ### Gameplay
-![gameplay](gameplay.webp.jpg) 
+![gameplay](assets/gameplay.webp.jpg) 
 
 ### Pause Screen
-![pause screen](resume.webp.jpg)
+![pause screen](assets/resume.webp.jpg)
 
 ### Boss Level
-![boss level](boss.webp.jpg)
+![boss level](assets/boss.webp.jpg)
 
 ### Game Over
-![game level](game_over.webp.jpg)
+![game level](assets/game_over.webp.jpg)
 
 
 ## 🎯 Project Goal
