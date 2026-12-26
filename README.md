@@ -98,3 +98,14 @@ Developed as a personal Python project.
 **GitHub Repository:** 
 [Neon Snake – Arcade Edition](https://github.com/tanisiagarwal3011-collab/Neon-Snake-Arcade-Edition)
 
+## 📜 Copyright
+
+Copyright © 2026 Tanisi Agarwal. All rights reserved.
+
+This project is publicly available for portfolio
+demonstration and educational viewing purposes.
+
+Commercial use, resale, redistribution, or publication
+of modified versions is prohibited without prior
+written permission from the copyright holder,
+subject to applicable law.
