@@ -85,7 +85,7 @@ python snake_game.py
 ![boss level](assets/boss.webp.jpg)
 
 ### Game Over
-![game level](assets/game_over.webp.jpg)
+![game Over](assets/game_over.webp.jpg)
 
 
 ## 🎯 Project Goal
@@ -95,4 +95,6 @@ This project was created to practise Python programming, improve problem-solving
 ## 👩‍💻 Developer
 
 Developed as a personal Python project.
+**GitHub Repository:** 
+[Neon Snake – Arcade Edition](https://github.com/tanisiagarwal3011-collab/Neon-Snake-Arcade-Edition)
 
